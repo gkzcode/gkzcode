@@ -14,6 +14,6 @@ Tenho conhecimentos em desenvolvimento backend, com interesse em Java e bancos d
 
 ### 🛠️ Stack
 
-<img src="https://skillicons.dev/icons?i=py,java,lua,postgresql,mysql,github" alt="Html, Css, Python, Java, Node.js, Lua, PostgreSQL, MongoDB, Redis, Kafka, Docker, Kubernetes, AWS, GCP, Prometheus, Grafana, GitHub Actions, Linux"/>
+<img src="https://skillicons.dev/icons?i=py,java,lua,postgresql,mysql,spring,github" alt="Html, Css, Python, Java, Node.js, Lua, PostgreSQL, MongoDB, Redis, Kafka, Docker, Kubernetes, AWS, GCP, Prometheus, Grafana, GitHub Actions, Linux"/>
 
 
